@@ -16,6 +16,8 @@ I'm building my path towards a career in **cybercrime investigation and internat
 | Project | Description |
 |---------|-------------|
 | [ioc-extractor](https://github.com/Mals4life/ioc-extractor) | CLI tool that extracts URLs, IPs, domains, emails and hashes from logs and phishing emails. Supports defanged indicators and JSON/CSV output. |
+| [phishing-analyzer](https://github.com/Mals4life/phishing-analyzer) | Triages suspicious emails (.eml): SPF/DKIM/DMARC, spoofed senders, deceptive links, dangerous attachments and a risk score. |
+| [ssh-log-analyzer](https://github.com/Mals4life/ssh-log-analyzer) | Detects SSH brute force, password spraying and compromised logins in Linux auth logs. |
 | [writeups](https://github.com/Mals4life/writeups) | Step-by-step solutions to forensics, blue team and CTF challenges. |
 
 ## 📚 Currently learning
