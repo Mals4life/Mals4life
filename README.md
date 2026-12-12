@@ -32,9 +32,11 @@ I'm building my path towards a career in **cybercrime investigation and internat
 
 ## 🌍 Languages
 
-Spanish · English
+Spanish · English · Portuguese · German (learning)
 
 ## 📫 Contact
 
 - GitHub: [@Mals4life](https://github.com/Mals4life)
+- Discord: `malsium`
+- Instagram: [@juaanmmi](https://instagram.com/juaanmmi)
 <!-- - LinkedIn: add your link here -->
